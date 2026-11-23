@@ -1,22 +1,24 @@
 #
 # Automatically generated CSV list of IPv4 proxy exit subnets.
 # Extracted from proxy_exits_30d_ipv4.csv (min. 16 subnet hits)
-# Generated: Mon Nov 16 02:03:26 2026
+# Generated: Mon Nov 23 02:03:04 2026
 # Reference: https://github.com/mannfredcom/semi-static-proxy-ips/
 #
 subnet mask,description
-102.206.48.0/24,55 unique IPv4 exits on subnet
-102.206.49.0/24,32 unique IPv4 exits on subnet
-102.206.50.0/24,34 unique IPv4 exits on subnet
-102.206.51.0/24,65 unique IPv4 exits on subnet
-103.1.50.0/24,45 unique IPv4 exits on subnet
-103.156.233.0/24,16 unique IPv4 exits on subnet
+1.20.101.0/24,19 unique IPv4 exits on subnet
+102.206.48.0/24,52 unique IPv4 exits on subnet
+102.206.49.0/24,22 unique IPv4 exits on subnet
+102.206.50.0/24,28 unique IPv4 exits on subnet
+102.206.51.0/24,66 unique IPv4 exits on subnet
+103.1.50.0/24,41 unique IPv4 exits on subnet
+103.156.233.0/24,17 unique IPv4 exits on subnet
 104.218.199.0/24,20 unique IPv4 exits on subnet
 104.251.93.0/24,20 unique IPv4 exits on subnet
-138.118.202.0/24,23 unique IPv4 exits on subnet
-150.40.118.0/24,89 unique IPv4 exits on subnet
-150.40.119.0/24,46 unique IPv4 exits on subnet
-186.148.179.0/24,29 unique IPv4 exits on subnet
-39.182.231.0/24,23 unique IPv4 exits on subnet
-45.198.20.0/24,17 unique IPv4 exits on subnet
-89.124.8.0/24,21 unique IPv4 exits on subnet
+138.118.202.0/24,19 unique IPv4 exits on subnet
+150.40.118.0/24,68 unique IPv4 exits on subnet
+150.40.119.0/24,43 unique IPv4 exits on subnet
+163.61.245.0/24,16 unique IPv4 exits on subnet
+186.148.179.0/24,41 unique IPv4 exits on subnet
+39.182.231.0/24,20 unique IPv4 exits on subnet
+45.198.20.0/24,19 unique IPv4 exits on subnet
+89.124.8.0/24,19 unique IPv4 exits on subnet
