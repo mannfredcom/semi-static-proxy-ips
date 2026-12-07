@@ -1,31 +1,29 @@
 #
 # Automatically generated CSV list of IPv4 proxy exit subnets.
 # Extracted from proxy_exits_7d_ipv4.csv (min. 16 subnet hits)
-# Generated: Mon Nov 30 02:02:55 2026
+# Generated: Mon Dec  7 02:02:29 2026
 # Reference: https://github.com/mannfredcom/semi-static-proxy-ips/
 #
 subnet mask,description
 1.20.101.0/24,19 unique IPv4 exits on subnet
-102.206.48.0/24,86 unique IPv4 exits on subnet
-102.206.49.0/24,46 unique IPv4 exits on subnet
-102.206.50.0/24,50 unique IPv4 exits on subnet
-102.206.51.0/24,100 unique IPv4 exits on subnet
+102.206.48.0/24,99 unique IPv4 exits on subnet
+102.206.49.0/24,54 unique IPv4 exits on subnet
+102.206.50.0/24,57 unique IPv4 exits on subnet
+102.206.51.0/24,97 unique IPv4 exits on subnet
 103.1.50.0/24,46 unique IPv4 exits on subnet
-103.136.106.0/24,24 unique IPv4 exits on subnet
-103.156.233.0/24,20 unique IPv4 exits on subnet
-103.176.96.0/24,17 unique IPv4 exits on subnet
-103.176.97.0/24,17 unique IPv4 exits on subnet
-103.81.111.0/24,43 unique IPv4 exits on subnet
-104.218.199.0/24,20 unique IPv4 exits on subnet
-104.251.93.0/24,20 unique IPv4 exits on subnet
-116.204.166.0/24,22 unique IPv4 exits on subnet
-150.40.118.0/24,129 unique IPv4 exits on subnet
-150.40.119.0/24,86 unique IPv4 exits on subnet
-163.61.245.0/24,21 unique IPv4 exits on subnet
-186.148.179.0/24,27 unique IPv4 exits on subnet
-186.247.181.0/24,22 unique IPv4 exits on subnet
-201.7.31.0/24,16 unique IPv4 exits on subnet
+103.136.106.0/24,17 unique IPv4 exits on subnet
+103.156.233.0/24,23 unique IPv4 exits on subnet
+103.176.96.0/24,16 unique IPv4 exits on subnet
+103.176.97.0/24,16 unique IPv4 exits on subnet
+103.81.111.0/24,23 unique IPv4 exits on subnet
+113.53.29.0/24,16 unique IPv4 exits on subnet
+116.204.166.0/24,24 unique IPv4 exits on subnet
+150.40.118.0/24,150 unique IPv4 exits on subnet
+150.40.119.0/24,97 unique IPv4 exits on subnet
+161.22.33.0/24,16 unique IPv4 exits on subnet
+163.61.245.0/24,25 unique IPv4 exits on subnet
+186.148.179.0/24,28 unique IPv4 exits on subnet
+201.7.31.0/24,17 unique IPv4 exits on subnet
 45.198.20.0/24,19 unique IPv4 exits on subnet
-62.106.78.0/24,30 unique IPv4 exits on subnet
-79.98.32.0/24,18 unique IPv4 exits on subnet
+79.98.32.0/24,17 unique IPv4 exits on subnet
 89.124.8.0/24,18 unique IPv4 exits on subnet
