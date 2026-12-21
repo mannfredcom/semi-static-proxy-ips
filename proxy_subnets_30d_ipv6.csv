@@ -1,8 +1,8 @@
 #
 # Automatically generated CSV list of IPv6 proxy exit subnets.
 # Extracted from proxy_exits_30d_ipv6.csv (min. 16 subnet hits)
-# Generated: Mon Dec 14 02:03:29 2026
+# Generated: Mon Dec 21 02:03:29 2026
 # Reference: https://github.com/mannfredcom/semi-static-proxy-ips/
 #
 subnet mask,description
-2a09:e683:7:0::/56,21 unique IPv6 exits from entry IP 157.90.113.23
+2a09:e683:7:0::/56,22 unique IPv6 exits from entry IP 157.90.113.23
